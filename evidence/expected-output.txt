@@ -1,0 +1,9 @@
+Expected checks after running ./scripts/setup.sh
+
+1. app/config.conf exists.
+2. app/logs/server.bak exists and contains exactly: Started
+3. app/logs/server.log has been renamed and should no longer exist after setup.
+4. The terminal prints the recursive app directory listing.
+5. The terminal prints a long listing for app/config.conf.
+
+Exact permission bits and timestamps vary by machine and umask. Run the script yourself and capture your own terminal screenshot if evidence is required.
